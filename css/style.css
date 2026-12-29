@@ -3380,3 +3380,6 @@ img {
     background: #29251F;
     color: #FFFFFF;
 }
+.nav-icons a i {
+    font-size: 17px;
+}
