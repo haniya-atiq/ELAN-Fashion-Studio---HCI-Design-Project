@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | ÉLAN Fashion Studio</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="../index.html" class="logo">
+        ÉLAN
+        <span>FASHION STUDIO</span>
+    </a>
+
+    <nav class="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="size-guide.html">Size Guide</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart</a>
+        <a href="account.html" class="active">Account</a>
+    </div>
+</header>
+
+<main class="account-page">
+
+    <section class="account-hero">
+        <p class="eyebrow">WELCOME TO ÉLAN</p>
+        <h1>My Account</h1>
+        <p>Manage your personal information and orders.</p>
+    </section>
+
+    <section class="account-container">
+
+        <div class="account-profile-card">
+
+            <div class="account-avatar">♡</div>
+
+            <h2>My Profile</h2>
+            <p class="profile-description">
+                Update your personal information below.
+            </p>
+
+            <form id="accountForm">
+
+                <label for="accountName">Full Name</label>
+                <input type="text" id="accountName"
+                       placeholder="Enter your name" required>
+
+                <label for="accountEmail">Email Address</label>
+                <input type="email" id="accountEmail"
+                       placeholder="Enter your email" required>
+
+                <label for="accountPhone">Phone Number</label>
+                <input type="tel" id="accountPhone"
+                       placeholder="Enter phone number">
+
+                <label for="accountCity">City</label>
+                <input type="text" id="accountCity"
+                       placeholder="Enter your city">
+
+                <button type="submit" class="save-profile-btn">
+                    SAVE CHANGES
+                </button>
+
+            </form>
+
+            <p id="profileMessage" class="profile-message"></p>
+
+        </div>
+
+        <div class="account-details">
+
+            <div class="account-info-card">
+                <p class="eyebrow">YOUR SHOPPING</p>
+                <h2>Order History</h2>
+                <p>View your previously placed orders.</p>
+
+                <div id="accountOrders" class="account-orders">
+                    <p class="no-orders">No orders available yet.</p>
+                </div>
+            </div>
+
+            <div class="account-shortcuts">
+                <h2>Quick Links</h2>
+
+                <a href="wishlist.html">
+                    <span>♡</span>
+                    My Wishlist
+                    <span>→</span>
+                </a>
+
+                <a href="cart.html">
+                    <span>🛍</span>
+                    Shopping Cart
+                    <span>→</span>
+                </a>
+
+                <a href="shop.html">
+                    <span>✧</span>
+                    Explore Collection
+                    <span>→</span>
+                </a>
+
+                <a href="size-guide.html">
+                    <span>↔</span>
+                    Virtual Size Guide
+                    <span>→</span>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div>
+        <h2>ÉLAN</h2>
+        <p>Style that fits you.</p>
+    </div>
+    <p>© 2026 ÉLAN Fashion Studio. All rights reserved.</p>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

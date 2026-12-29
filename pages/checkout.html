@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | ÉLAN Fashion Studio</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="../index.html" class="logo">
+        ÉLAN
+        <span>FASHION STUDIO</span>
+    </a>
+
+    <nav class="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="size-guide.html">Size Guide</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart</a>
+        <a href="account.html">Account</a>
+    </div>
+</header>
+
+<main class="checkout-page">
+
+    <section class="checkout-hero">
+        <p class="eyebrow">ALMOST YOURS</p>
+        <h1>Checkout</h1>
+        <p>Complete your details to place your order.</p>
+    </section>
+
+    <section class="checkout-container">
+
+        <div class="checkout-form-card">
+
+            <h2>Delivery Information</h2>
+
+            <form id="checkoutForm">
+
+                <div class="checkout-fields">
+
+                    <div class="checkout-field">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName"
+                               placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="checkout-field">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email"
+                               placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="checkout-field">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone"
+                               placeholder="03XXXXXXXXX"
+                               pattern="03[0-9]{9}" required>
+                    </div>
+
+                    <div class="checkout-field">
+                        <label for="city">City</label>
+                        <select id="city" required>
+                            <option value="">Select your city</option>
+                            <option>Islamabad</option>
+                            <option>Rawalpindi</option>
+                            <option>Lahore</option>
+                            <option>Karachi</option>
+                            <option>Faisalabad</option>
+                            <option>Peshawar</option>
+                            <option>Multan</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="checkout-field full-width">
+                        <label for="address">Complete Delivery Address</label>
+                        <textarea id="address"
+                                  placeholder="House number, street, area..."
+                                  rows="4" required></textarea>
+                    </div>
+
+                    <div class="checkout-field full-width">
+                        <label for="postalCode">Postal Code</label>
+                        <input type="text" id="postalCode"
+                               placeholder="Enter postal code">
+                    </div>
+
+                </div>
+
+                <h2 class="payment-heading">Payment Method</h2>
+
+                <div class="payment-options">
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment"
+                               value="Cash on Delivery" checked>
+                        <span>
+                            <strong>Cash on Delivery</strong>
+                            <small>Pay when your order arrives.</small>
+                        </span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment"
+                               value="Bank Transfer">
+                        <span>
+                            <strong>Bank Transfer</strong>
+                            <small>Demo option — no actual payment processing.</small>
+                        </span>
+                    </label>
+
+                </div>
+
+                <button type="submit" class="checkout-submit-btn">
+                PLACE ORDER
+                </button>
+    
+            </form>
+
+        </div>
+
+        <aside class="checkout-summary">
+
+            <h2>Your Order</h2>
+
+            <div id="checkoutItems"></div>
+
+            <div class="checkout-total-row">
+                <span>Subtotal</span>
+                <span id="checkoutSubtotal">Rs. 0</span>
+            </div>
+
+            <div class="checkout-total-row">
+                <span>Shipping</span>
+                <span id="checkoutShipping">Rs. 0</span>
+            </div>
+
+            <div class="checkout-grand-total">
+                <span>Total</span>
+                <span id="checkoutTotal">Rs. 0</span>
+            </div>
+
+            <a href="cart.html" class="back-cart-link">
+                ← Back to Cart
+            </a>
+
+        </aside>
+
+    </section>
+
+    <div id="orderMessage" class="order-message" aria-live="polite"></div>
+
+</main>
+
+<footer class="site-footer">
+    <div>
+        <h2>ÉLAN</h2>
+        <p>Style that fits you.</p>
+    </div>
+    <p>© 2026 ÉLAN Fashion Studio. All rights reserved.</p>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

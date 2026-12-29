@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Collection | ÉLAN Fashion Studio</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        FREE SHIPPING ON ORDERS ABOVE RS. 6,000
+    </div>
+
+    <header class="shop-header">
+        <a href="../index.html" class="shop-logo">
+            <span>ÉLAN</span>
+            <small>FASHION STUDIO</small>
+        </a>
+
+        <nav class="shop-nav">
+            <a href="../index.html">HOME</a>
+            <a href="shop.html">SHOP</a>
+            <a href="men.html" class="active">MEN</a>
+            <a href="women.html">WOMEN</a>
+            <a href="size-guide.html">SIZE GUIDE</a>
+        </nav>
+
+        <div class="shop-header-links">
+            <a href="account.html">Account</a>
+            <a href="wishlist.html">WISHLIST</a>
+            <a href="cart.html">CART (<span id="cartCount">0</span>)</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="collection-hero men-collection-hero">
+            <div>
+                <p>ÉLAN MEN</p>
+                <h1>Modern Essentials</h1>
+                <span>Refined styles for every day and every occasion.</span>
+                <a href="#menProducts">EXPLORE COLLECTION</a>
+            </div>
+        </section>
+
+        <section class="shop-section" id="menProducts">
+            <div class="shop-heading">
+                <div>
+                    <p class="shop-eyebrow">MADE FOR EVERYDAY STYLE</p>
+                    <h2>Men's Collection</h2>
+                </div>
+
+                <input type="search" id="productSearch"
+                       placeholder="Search men's products...">
+            </div>
+
+            <div class="shop-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="shirts">Shirts</button>
+                <button class="filter-btn" data-filter="trousers">Trousers</button>
+                <button class="filter-btn" data-filter="outerwear">Outerwear</button>
+                <button class="filter-btn" data-filter="tshirts">T-Shirts</button>
+            </div>
+
+            <p class="product-result" id="productResult">Showing all products</p>
+
+            <div class="shop-products" id="shopProducts">
+
+                <article class="shop-product" data-category="shirts">
+                    <a href="product-details.html" class="product-detail-link"
+                    data-name="Classic Formal Shirt"
+                    data-price="3500"
+                    data-category="MEN · SHIRTS">
+                        <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=700&q=85"
+                             alt="Men's formal shirt">
+                    </a>
+                    <div class="shop-product-info">
+                        <p>MEN · SHIRTS</p>
+                        <h3>Classic Formal Shirt</h3>
+                        <span>Rs. 3,500</span>
+                        <button class="add-cart-btn" data-name="Classic Formal Shirt" data-price="3500">ADD TO CART</button>
+                        <button onclick="addToWishlist(
+                        'Classic Formal Shirt',
+                        3500,
+                        'https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=700&q=85'
+                        )">
+                        ♡
+                        </button>
+                    </div>
+                </article>
+
+                <article class="shop-product" data-category="tshirts">
+                    <a href="product-details.html" class="product-detail-link"
+                    data-name="Essential Cotton Tee"
+                    data-price="1800"
+                    data-category="MEN · T-SHIRTS">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85"
+                             alt="Men's cotton t-shirt">
+                    </a>
+                    <div class="shop-product-info">
+                        <p>MEN · T-SHIRTS</p>
+                        <h3>Essential Cotton Tee</h3>
+                        <span>Rs. 1,800</span>
+                        <button class="add-cart-btn" data-name="Essential Cotton Tee" data-price="1800">ADD TO CART</button>
+                        <button onclick="addToWishlist(
+                        'Essential Cotton Tee',
+                        1800,
+                        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85'
+                        )">
+                        ♡
+                        </button>
+                    </div>
+                </article>
+
+                <article class="shop-product" data-category="trousers">
+                    <a href="product-details.html" class="product-detail-link"
+                    data-name="Relaxed Fit Trousers"
+                    data-price="3200"
+                    data-category="MEN · TROUSERS">
+                        <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=700&q=85"
+                             alt="Men's casual trousers">
+                    </a>
+                    <div class="shop-product-info">
+                        <p>MEN · TROUSERS</p>
+                        <h3>Relaxed Fit Trousers</h3>
+                        <span>Rs. 3,200</span>
+                        <button class="add-cart-btn" data-name="Relaxed Fit Trousers" data-price="3200">ADD TO CART</button>
+                        <button onclick="addToWishlist(
+                        'Relaxed Fit Trousers',
+                        3200,
+                        'https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=700&q=85'
+                        )">
+                        ♡
+                        </button>
+                    </div>
+                </article>
+
+                <article class="shop-product" data-category="outerwear">
+                    <a href="product-details.html" class="product-detail-link"
+                    data-name="Everyday Leather Jacket"
+                    data-price="6500"
+                    data-category="MEN · OUTERWEAR">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=85"
+                             alt="Men's jacket">
+                    </a>
+                    <div class="shop-product-info">
+                        <p>MEN · OUTERWEAR</p>
+                        <h3>Everyday Leather Jacket</h3>
+                        <span>Rs. 6,500</span>
+                        <button class="add-cart-btn" data-name="Everyday Leather Jacket" data-price="6500">ADD TO CART</button>
+                        <button onclick="addToWishlist(
+                        'Everyday Leather Jacket',
+                        6500,
+                        'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=85'
+                        )">
+                        ♡
+                        </button>
+                    </div>
+                </article>
+
+                <article class="shop-product" data-category="shirts">
+                    <a href="product-details.html" class="product-detail-link"
+                    data-name="Casual Button Shirt"
+                    data-price="2900"
+                    data-category="MEN · SHIRTS">
+                        <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=85"
+                             alt="Men's casual button shirt">
+                    </a>
+                    <div class="shop-product-info">
+                        <p>MEN · SHIRTS</p>
+                        <h3>Casual Button Shirt</h3>
+                        <span>Rs. 2,900</span>
+                        <button class="add-cart-btn" data-name="Casual Button Shirt" data-price="2900">ADD TO CART</button>
+                        <button onclick="addToWishlist(
+                        'Casual Button Shirt',
+                        2900,
+                        'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=85'
+                        )">
+                        ♡
+                        </button>
+                    </div>
+                </article>
+
+                <article class="shop-product" data-category="tshirts">
+                    <a href="product-details.html" class="product-detail-link"
+                    data-name="Minimal Everyday Tee"
+                    data-price="1600"
+                    data-category="MEN · T-SHIRTS">
+                        <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=700&q=85"
+                             alt="Men's basic t-shirt">
+                    </a>
+                    <div class="shop-product-info">
+                        <p>MEN · T-SHIRTS</p>
+                        <h3>Minimal Everyday Tee</h3>
+                        <span>Rs. 1,600</span>
+                        <button class="add-cart-btn" data-name="Minimal Everyday Tee" data-price="1600">ADD TO CART</button>
+                        <button onclick="addToWishlist(
+                        'Minimal Everyday Tee',
+                        1600,
+                        'https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=700&q=85'
+                        )">
+                        ♡
+                        </button>
+                    </div>
+                </article>
+
+                <article class="shop-product" data-category="trousers">
+                    <a href="product-details.html" class="product-detail-link"
+                    data-name="Tailored Straight Pants"
+                    data-price="3700"
+                    data-category="MEN · TROUSERS">
+                        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=700&q=85"
+                             alt="Men's tailored trousers">
+                    </a>
+                    <div class="shop-product-info">
+                        <p>MEN · TROUSERS</p>
+                        <h3>Tailored Straight Pants</h3>
+                        <span>Rs. 3,700</span>
+                        <button class="add-cart-btn" data-name="Tailored Straight Pants" data-price="3700">ADD TO CART</button>
+                        <button onclick="addToWishlist(
+                        'Tailored Straight Pants',
+                        3700,
+                        'https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=700&q=85'
+                        )">
+                        ♡
+                        </button>
+                    </div>
+                </article>
+
+                <article class="shop-product" data-category="outerwear">
+                    <a href="product-details.html" class="product-detail-link"
+                    data-name="Classic Casual Coat"
+                    data-price="5800"
+                    data-category="MEN · OUTERWEAR">
+                        <img src="https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=700&q=85"
+                             alt="Men's casual coat">
+                    </a>
+                    <div class="shop-product-info">
+                        <p>MEN · OUTERWEAR</p>
+                        <h3>Classic Casual Coat</h3>
+                        <span>Rs. 5,800</span>
+                        <button class="add-cart-btn" data-name="Classic Casual Coat" data-price="5800">ADD TO CART</button>
+                        <button onclick="addToWishlist(
+                        'Classic Casual Coat',
+                        5800,
+                        'https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=700&q=85'
+                        )">
+                        ♡
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="noProducts" class="no-products" hidden>
+                No products found. Try another search.
+            </p>
+        </section>
+
+        <section class="shop-size-banner">
+            <div>
+                <p>FIND YOUR PERFECT FIT</p>
+                <h2>Every style deserves the right size.</h2>
+                <span>Use our size guide before choosing your fit.</span>
+            </div>
+            <a href="size-guide.html">VIEW SIZE GUIDE →</a>
+        </section>
+    </main>
+
+    <footer class="shop-footer">
+        <a href="../index.html">ÉLAN FASHION STUDIO</a>
+        <p>Style that fits you.</p>
+        <span>© 2026 ÉLAN Fashion Studio. All rights reserved.</span>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

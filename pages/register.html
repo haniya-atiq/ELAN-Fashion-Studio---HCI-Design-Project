@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | ÉLAN Fashion Studio</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="auth-page">
+
+    <div class="announcement-bar">
+        FREE SHIPPING ON ORDERS ABOVE RS. 6,000
+    </div>
+
+    <header class="auth-header">
+        <a href="../index.html" class="auth-logo">
+            <span>ÉLAN</span>
+            <small>FASHION STUDIO</small>
+        </a>
+        <a href="../index.html" class="back-home">← Back to Home</a>
+    </header>
+
+    <main class="auth-container register-container">
+        <section class="auth-card">
+            <p class="auth-eyebrow">JOIN ÉLAN</p>
+            <h1>Create Account</h1>
+            <p class="auth-description">
+                Create your account and discover your style.
+            </p>
+
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName"
+                           placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="registerEmail">Email Address</label>
+                    <input type="email" id="registerEmail"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword"
+                           placeholder="Create a password" minlength="6" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword"
+                           placeholder="Confirm your password" minlength="6" required>
+                </div>
+
+                <label class="terms-option">
+                    <input type="checkbox" id="acceptTerms" required>
+                    I agree to the Terms and Conditions.
+                </label>
+
+                <button type="submit" class="auth-button">
+                    CREATE ACCOUNT
+                </button>
+            </form>
+
+            <p class="auth-switch">
+                Already have an account?
+                <a href="login.html">Sign In</a>
+            </p>
+        </section>
+
+        <section class="auth-image register-image">
+            <div class="auth-image-content">
+                <p>YOUR STYLE, YOUR STORY</p>
+                <h2>Discover a<br>better fit.</h2>
+                <span>Fashion made for everyone.</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="auth-footer">
+        © 2026 ÉLAN Fashion Studio. All rights reserved.
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

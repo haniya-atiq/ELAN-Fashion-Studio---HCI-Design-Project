@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | ÉLAN Fashion Studio</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="../index.html" class="logo">
+        ÉLAN
+        <span>FASHION STUDIO</span>
+    </a>
+
+    <nav class="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="size-guide.html">Size Guide</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html" class="active">Cart</a>
+        <a href="account.html">Account</a>
+    </div>
+</header>
+
+<main class="cart-page">
+
+    <section class="cart-hero">
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h1>Shopping Cart</h1>
+        <p>Review your selected pieces before checkout.</p>
+    </section>
+
+    <section class="cart-container">
+
+        <div class="cart-items-section">
+            <div class="cart-heading">
+                <h2>Your Items</h2>
+                <span id="cartItemCount">0 Items</span>
+            </div>
+
+            <div id="cartItems"></div>
+
+            <div id="emptyCart" class="empty-cart">
+                <div>♡</div>
+                <h2>Your Cart is Empty</h2>
+                <p>Discover something beautiful for your wardrobe.</p>
+                <a href="shop.html">CONTINUE SHOPPING</a>
+            </div>
+
+            <a href="shop.html" class="continue-shopping">
+                ← Continue Shopping
+            </a>
+        </div>
+
+        <aside class="cart-summary">
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">Rs. 0</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Shipping</span>
+                <span id="cartShipping">Rs. 0</span>
+            </div>
+
+            <div class="summary-total">
+                <span>Total</span>
+                <span id="cartTotal">Rs. 0</span>
+            </div>
+
+            <a href="checkout.html" class="checkout-btn">
+                PROCEED TO CHECKOUT
+            </a>
+
+            <p class="cart-note">
+                Shipping charges are calculated at checkout.
+            </p>
+        </aside>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div>
+        <h2>ÉLAN</h2>
+        <p>Style that fits you.</p>
+    </div>
+    <p>© 2026 ÉLAN Fashion Studio. All rights reserved.</p>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

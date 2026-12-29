@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Size Guide | ÉLAN Fashion Studio</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="../index.html" class="logo">ÉLAN <span>FASHION STUDIO</span></a>
+
+    <nav class="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="size-guide.html" class="active">Size Guide</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart</a>
+        <a href="account.html">Account</a>
+    </div>
+</header>
+
+<main class="size-guide-page">
+
+    <section class="size-guide-hero">
+        <p class="eyebrow">THE PERFECT FIT</p>
+        <h1>Find Your Perfect Size</h1>
+        <p>
+            A better fit starts with the right measurements.
+            Enter your measurements below to discover your recommended size.
+        </p>
+    </section>
+
+    <section class="size-guide-container">
+
+        <div class="size-form-card">
+            <p class="eyebrow">PERSONAL SIZE ASSISTANT</p>
+            <h2>Enter Your Measurements</h2>
+            <p class="form-description">
+                Fill in your measurements to receive a size recommendation.
+            </p>
+
+            <form id="sizeForm">
+
+                <label for="fitType">Choose Your Fit</label>
+                <select id="fitType" required>
+                    <option value="women">Women's Fit</option>
+                    <option value="men">Men's Fit</option>
+                </select>
+
+                <label for="unit">Measurement Unit</label>
+                <select id="unit">
+                    <option value="cm">Centimeters (cm)</option>
+                    <option value="in">Inches (in)</option>
+                </select>
+
+                <div class="measurement-grid">
+
+                    <div>
+                        <label for="height">Height</label>
+                        <input type="number" id="height" placeholder="e.g. 165" min="1" step="any" required>
+                    </div>
+
+                    <div>
+                        <label for="chest">Chest / Bust</label>
+                        <input type="number" id="chest" placeholder="e.g. 90" min="1" step="any" required>
+                    </div>
+
+                    <div>
+                        <label for="waist">Waist</label>
+                        <input type="number" id="waist" placeholder="e.g. 72" min="1" step="any" required>
+                    </div>
+
+                    <div>
+                        <label for="hip">Hip</label>
+                        <input type="number" id="hip" placeholder="e.g. 96" min="1" step="any" required>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="size-submit-btn">
+                    FIND MY SIZE
+                </button>
+
+                <button type="reset" class="size-reset-btn">
+                    RESET MEASUREMENTS
+                </button>
+
+            </form>
+
+            <div id="sizeResult" class="size-result" aria-live="polite"></div>
+        </div>
+
+        <div class="size-guide-image">
+            <img
+                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+                alt="Fashion clothing collection"
+            >
+            <div class="image-caption">
+                <h3>Style Begins With the Right Fit</h3>
+                <p>Feel confident in every outfit.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="size-chart-section">
+        <p class="eyebrow">SIZE REFERENCE</p>
+        <h2>Our Size Chart</h2>
+        <p>Approximate body measurements in centimeters.</p>
+
+        <div class="size-table-wrapper">
+            <table class="size-chart-table">
+                <thead>
+                    <tr>
+                        <th>Size</th>
+                        <th>Chest / Bust</th>
+                        <th>Waist</th>
+                        <th>Hip</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr><td>XS</td><td>80–84</td><td>60–64</td><td>86–90</td></tr>
+                    <tr><td>S</td><td>85–89</td><td>65–69</td><td>91–95</td></tr>
+                    <tr><td>M</td><td>90–94</td><td>70–74</td><td>96–100</td></tr>
+                    <tr><td>L</td><td>95–99</td><td>75–79</td><td>101–105</td></tr>
+                    <tr><td>XL</td><td>100–104</td><td>80–84</td><td>106–110</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="size-note">
+            These are sample size ranges for this project. Actual garment fit may vary
+            depending on the product, fabric and design.
+        </p>
+    </section>
+
+    <section class="measurement-tips">
+        <h2>How to Measure Yourself</h2>
+
+        <div class="tips-grid">
+            <div>
+                <h3>01. Chest / Bust</h3>
+                <p>Measure around the fullest part of your chest or bust.</p>
+            </div>
+
+            <div>
+                <h3>02. Waist</h3>
+                <p>Measure around your natural waistline.</p>
+            </div>
+
+            <div>
+                <h3>03. Hips</h3>
+                <p>Measure around the fullest part of your hips.</p>
+            </div>
+
+            <div>
+                <h3>04. Height</h3>
+                <p>Measure your full height from head to toe.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div>
+        <h2>ÉLAN</h2>
+        <p>Style that fits you.</p>
+    </div>
+    <p>© 2026 ÉLAN Fashion Studio. All rights reserved.</p>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
